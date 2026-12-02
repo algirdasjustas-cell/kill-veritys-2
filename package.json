@@ -1,0 +1,8 @@
+{
+  "name": "kill-veritys",
+  "version": "1.0.0",
+  "description": "Block-style 3D arena shooter in the browser",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
